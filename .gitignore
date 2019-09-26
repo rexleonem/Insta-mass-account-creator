@@ -6,3 +6,5 @@ appunti.txt
 myconfig.py
 debug.log
 /env
+config.bat
+node_modules
